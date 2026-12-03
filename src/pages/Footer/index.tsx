@@ -52,7 +52,7 @@ export function Footer() {
           </DivInfo>
           <DivInfo>
             <h2>Horário de Atendimento</h2>
-            <span>Segunda à Sexta 09h às 18h.</span>
+            <span>Segunda à Sexta 08h às 18h.</span>
           </DivInfo>
         </DivContact>
 
