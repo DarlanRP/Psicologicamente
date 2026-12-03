@@ -12,7 +12,7 @@ import { Envelope, InstagramLogo, WhatsappLogo } from "@phosphor-icons/react";
 import { toast } from "sonner";
 
 export function Footer() {
-  const email = "psi.aline@outlook.com.br";
+  const email = "aline.pacientespsi@gmail.com";
 
   async function handleCopie() {
     await navigator.clipboard.writeText(email);
@@ -37,23 +37,22 @@ export function Footer() {
             <span>
               <Envelope size={24} />{" "}
               <p onClick={handleCopie} style={{ cursor: "pointer" }}>
-                psi.aline@outlook.com.br
+                aline.pacientespsi@gmail.com
               </p>
             </span>
             <span>
               <InstagramLogo size={24} />{" "}
               <a
                 target="_blank"
-                href="https://www.instagram.com/psi.alinesantoss/"
+                href="https://www.instagram.com/psialinesantoss/"
               >
-                @psi.alinesantoss
+                @psialinesantoss
               </a>
             </span>
           </DivInfo>
           <DivInfo>
             <h2>Horário de Atendimento</h2>
-            <span>Segunda à Sexta 09h às 17h.</span>
-            <span>Sábado 07h às 13h.</span>
+            <span>Segunda à Sexta 09h às 18h.</span>
           </DivInfo>
         </DivContact>
 
