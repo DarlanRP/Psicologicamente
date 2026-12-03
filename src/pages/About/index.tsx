@@ -38,11 +38,14 @@ export function About() {
                 Formação Acadêmica
               </span>
               <p>
-                Graduada em Psicologia pela Faculdade Ítalo, com parte da
-                formação realizada na FMU. Possuo experiência em projetos
-                sociais voltados ao atendimento infantil. Sou pós-graduada em
-                Terapia ABA e em Neuropsicologia, com ênfase no acompanhamento
-                de crianças e no Transtorno do Espectro Autista (TEA).
+                Psicóloga graduada pelo Centro Universitário UniÍtalo, com
+                formação complementar pela FMU. Sou pós-graduada em Análise do
+                Comportamento Aplicada (ABA), Terapia Cognitivo-Comportamental
+                (TCC) e Neuropsicologia pela Faculdade Líbano, com foco no
+                desenvolvimento infantil e nos transtornos do
+                neurodesenvolvimento, como o Transtorno do Espectro Autista
+                (TEA) e o Transtorno do Déficit de Atenção com Hiperatividade
+                (TDAH).
               </p>
             </Formation>
 
@@ -52,14 +55,14 @@ export function About() {
                 Atividades Atuais
               </span>
               <p>
-                Atualmente, realizo atendimentos clínicos na Clínica
-                Multidisciplinar Elaine Ribeiro, com foco no público infantil.
-                Também desenvolvo um trabalho de Terapia Social em uma
-                instituição religiosa, oferecendo apoio psicológico a pessoas em
-                situação de vulnerabilidade, ampliando o acesso ao cuidado
-                emocional. Além disso, realizo atendimentos online,
-                proporcionando comodidade e acolhimento para quem prefere ou
-                necessita dessa modalidade.
+                Atuo na prática clínica com foco no desenvolvimento infantil e
+                na orientação parental. Também exerço a supervisão clínica de
+                psicólogos recém-formados, oferecendo direcionamento e suporte
+                para uma atuação ética e segura. Além disso, coordeno um projeto
+                de terapia social em uma instituição religiosa, ampliando o
+                acesso ao cuidado psicológico para pessoas em situação de
+                vulnerabilidade. Realizo ainda atendimentos online,
+                proporcionando acolhimento, conforto e acessibilidade.
               </p>
             </CurrentActivities>
           </div>
