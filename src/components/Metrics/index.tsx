@@ -4,12 +4,12 @@ export function Metrics() {
   return (
     <MetricsContainer>
       <div>
-        <h1>+4800</h1>
+        <h1>+9600</h1>
         <span>Horas atendidas</span>
       </div>
 
       <div>
-        <h1>+550</h1>
+        <h1>+1100</h1>
         <span>Pacientes atendidos</span>
       </div>
     </MetricsContainer>
